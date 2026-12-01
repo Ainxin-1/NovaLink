@@ -1,19 +1,19 @@
 {
   "by_protocol": {
-    "ss": 38,
+    "ss": 39,
     "trojan": 5,
-    "vless": 416,
-    "vmess": 126
+    "vless": 589,
+    "vmess": 223
   },
   "by_state": {
-    "AVAILABLE": 329,
-    "DEGRADED": 5236,
-    "EXPIRED": 2994,
-    "FAILED": 341,
-    "NEW": 6100
+    "AVAILABLE": 597,
+    "DEGRADED": 5231,
+    "EXPIRED": 2970,
+    "FAILED": 325,
+    "NEW": 5877
   },
   "pool_total": 15000,
-  "published": 585,
+  "published": 856,
   "slim_total": 3000,
-  "updated": "2026-11-30T21:14:58Z"
+  "updated": "2026-12-01T11:07:24Z"
 }
